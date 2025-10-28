@@ -1,0 +1,4 @@
+timestamp_utc,topic,payload
+2025-10-26T20:42:29.343480,uXX/sensors/temperature,28.5
+2025-10-26T20:42:42.345877,uXX/data/status,testing_logger
+2025-10-26T20:42:51.827279,uXX/sensors/gps,"20.67,-103.34"
